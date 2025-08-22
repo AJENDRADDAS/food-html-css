@@ -1,0 +1,48 @@
+
+nav{
+    display: flex;
+    justify-content: space-between;
+    margin-left: 100px;
+    margin-right: 100px;
+    margin-top: 30px;
+}
+nav .head{
+    font-size: 30px;
+}
+.sub img
+{
+  width: 220px;
+  height: 320px;
+}
+.sub h2{
+
+    text-align: center;
+    align-items: center;
+    width: 220px;
+    height: 108px;
+}
+.sub h5{
+       text-align: center;
+    align-items: center;
+    width: 220px;
+    height: 108px;
+    margin-top: -20px;
+}
+.food1{
+    display: flex;
+    justify-content: space-around;
+    margin-top: 100px;
+  margin-left: 80px;
+  margin-right: 80px;
+}
+.food2{
+    display: flex;
+      justify-content: space-around;
+      margin-left: 80px;
+  margin-right: 80px;
+}
+.but{
+    display: flex;
+
+    justify-content:center ;
+}
